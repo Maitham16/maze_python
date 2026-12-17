@@ -2,7 +2,7 @@
 
 Can you find the exit? Turn one dot into a wall and try the same route again. This is the project from Kilizu’s step-by-step Python maze tutorial.
 
-[Download the starter ZIP](https://github.com/Maitham16/python-3d-maze/releases/download/v1.0.0/station-seven-starter.zip) · [Download the complete project](https://github.com/Maitham16/python-3d-maze/releases/download/v1.0.0/station-seven-complete.zip)
+[Download the starter ZIP](https://github.com/Maitham16/maze_python/releases/download/v1.0.0/station-seven-starter.zip) · [Download the complete project](https://github.com/Maitham16/maze_python/releases/download/v1.0.0/station-seven-complete.zip)
 
 ## Follow the video
 
